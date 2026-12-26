@@ -5,8 +5,8 @@
 <h1 align="center">Yushif</h1>
 
 <p align="center">
-  <b>Full-Stack Developer · Pentest &amp; Blue Team</b><br/>
-  <sub>Baku, Azerbaijan</sub>
+  <b>Senior Vibe Coder</b><br/>
+  <sub>Pentest &amp; Blue Team · Baku, Azerbaijan</sub>
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  I'm a full-stack developer building web platforms, APIs and control panels end to end.<br/>
+  I'm a senior vibe coder shipping web platforms, APIs and control panels end to end.<br/>
   My daily stack is TypeScript, Next.js, Go and Python, with Docker and Linux close behind.
 </p>
 
@@ -28,7 +28,7 @@
 <p align="center">
   I learn by shipping — from a web-scraping API platform and a change-detection service<br/>
   to a cyber-operations cockpit for SOC analysts. Always open to collaborating on<br/>
-  full-stack and security tooling projects.
+  web platforms and security tooling projects.
 </p>
 
 <h2 align="center">Contact me</h2>
